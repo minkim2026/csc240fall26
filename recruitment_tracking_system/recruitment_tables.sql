@@ -5,17 +5,21 @@
   • Applicant: applicant_id, first_name, last_name, email, phone
   • Application: application_id, applicant_id, job_id, application_date, status(Applied, Interview, Accepted, Rejected)
   • Interview: interview_id, application_id, interview_datetime, result(Pending, Passed, Failed)
-2. Stored Procedures
+2. Sample Data
+3. Stored Procedures
   • apply_for_job()
   • update_application_status()
   • schedule_interview()
-3. Functions
+4. Functions
   • get_application_count_by_job()
   • get_job_count_by_department()
-4. Triggers
+5. Views
+  • application_details
+  • application_summary
+6. Triggers
   • after_application_status_update
   • after_interview_insert
-5. Permissions
+7. Permissions
   • grant
 */
 
