@@ -2,38 +2,40 @@
 
 ## 1. Project Overview
 
-The Recruitment Tracking System is a database application designed to help a company manage its hiring process.
+The Recruitment Tracking System is a MySQL database application designed to manage the recruitment process.
 
-The system stores information about job postings, applicants, job applications, and interviews.
+It manages job postings, applicants, job applications, and interview schedules while tracking application status changes.
 
-It helps HR staff organize recruitment activities and track applicants throughout the hiring process, from application submission to the final hiring decision.
+## 2. Database Tables
 
-## 2. Main Entities
+•	Job: Stores job posting information, including job titles, departments, job descriptions, posting dates, and closing dates.
 
-•	Job Posting: Stores information about available positions, including job titles, departments, job descriptions, and posting dates.
+•	Applicant: Stores applicant information, including their names, email addresses, and phone numbers.
 
-•	Applicant: Stores information about job applicants, including their names, email addresses, and phone numbers.
+•	Application: Records job applications, including applicant IDs, job IDs, application dates, and application statuses.
 
-•	Application: Records which applicant applies for which job. It also stores the application date and status, such as Applied, Interview, Accepted, or Rejected.
+•	Interview: Stores interview schedules and results.
 
-•	Interview: Stores interview information, including interview dates, times, and results.
+•	Application Status History: Records application events, including status changes, insertions, and deletions.
 
-## 3. Business Processes
+## 3. Database Objects
 
-The database will support the following business processes:
+•	Stored Procedures: Create job postings, record applications, and schedule interviews.
 
-•	Create a Job Posting: HR staff can add new job openings and enter information about each position.
+•	Functions: Count applications by job and job postings by department.
 
-•	Register an Applicant: HR staff can record an applicant's contact information.
+•	Views: Display application details and recruitment summaries.
 
-•	Record a Job Application: HR staff can record which position an applicant applies for and when the application is submitted.
+•	Triggers: Automatically record application events and update application status when an interview is scheduled.
 
-•	Schedule an Interview: HR staff can schedule interviews and record the interview dates and times.
+## 4. User Permissions
 
-•	Update Application Status: HR staff can update an applicant's status as the hiring process moves forward.
+•	recruitment_admin: Full database access.
 
-•	Review Recruitment Information: HR staff can review applications, interview schedules, and results to help make hiring decisions.
+•	recruiter_user: Manages job postings and applicant information, executes stored procedures, and views recruitment data.
 
-## 4. Expected Benefits
+•	recruitment_viewer: Read-only access to application views.
 
-This database will help HR staff organize recruitment information and track applicants easily throughout the hiring process.
+## 5. Project Goal
+
+This project demonstrates relational database design and practical SQL skills through a recruitment tracking system, including data validation, automated logging, reporting, and role-based access control.
